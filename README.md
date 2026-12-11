@@ -119,6 +119,7 @@ ssh -p <SSH端口> -L 7500:127.0.0.1:7500 root@<服务器IP>
 ```text
 dist/FrpsDeployer.exe
 dist/Renci.SshNet.dll
+dist/FrpsDeployer-v1.0.0-portable.zip
 ```
 
 ## 目录结构
