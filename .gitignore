@@ -1,0 +1,16 @@
+# Build outputs
+src/bin/
+src/obj/
+*.pdb
+*.user
+*.suo
+.vs/
+
+# Local runtime data
+servers.json
+*.log
+
+# OS files
+Thumbs.db
+.DS_Store
+desktop.ini
